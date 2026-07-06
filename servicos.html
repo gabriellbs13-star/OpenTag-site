@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Tag - Serviços</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_opentag.png" alt="Logo Open Tag" />
+      </a>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="servicos">
+      <h2>Serviços</h2>
+      <div class="botoes-servicos">
+        <button data-servico="criar um site">🌐 Criação de Sites</button>
+        <button data-servico="desenvolver um app">📱 Desenvolvimento de Apps</button>
+        <button data-servico="criar um sistema personalizado">⚙️ Sistemas Personalizados</button>
+        <button data-servico="criar landing pages e portfólios">🖌️ Landing Pages</button>
+        <button data-servico="consultoria digital">💡 Consultoria Digital</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contato: opentag08@gmail.com | WhatsApp: +55 11 99185-7249</p>
+    <p>Instagram: <a href="https://instagram.com/opentag.br" target="_blank">@opentag.br</a></p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const botoes = document.querySelectorAll(".botoes-servicos button");
+    botoes.forEach(botao => {
+      botao.addEventListener("click", () => {
+        const servico = botao.getAttribute("data-servico");
+        const mensagem = `Olá, gostaria de solicitar um orçamento para ${servico}.`;
+        window.open(`https://wa.me/5511991857249?text=${encodeURIComponent(mensagem)}`, "_blank");
+      });
+    });
+  </script>
+</body>
+</html>
+

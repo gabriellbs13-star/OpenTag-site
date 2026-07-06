@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Tag - Quem Somos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_opentag.png" alt="Logo Open Tag" />
+      </a>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="quem-somos">
+      <img src="logo_opentag.png" alt="Logo Open Tag" class="logo-central" />
+      <h1>Quem Somos</h1>
+      <p>Somos a Open Tag, apaixonados por transformar ideias em soluções digitais inovadoras.</p>
+      <p>Nosso compromisso é entregar qualidade, agilidade e tecnologia de ponta para que seu projeto ganhe vida.</p>
+      <p>Queremos crescer junto com nossos clientes, oferecendo atendimento personalizado e suporte dedicado.</p>
+
+      <div class="imagens-tech">
+        <img src="https://images.pexels.com/photos/160107/pexels-photo-160107.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tecnologia 1" />
+        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tecnologia 2" />
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tecnologia 3" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contato: opentag08@gmail.com | WhatsApp: +55 11 99185-7249</p>
+    <p>Instagram: <a href="https://instagram.com/opentag.br" target="_blank">@opentag.br</a></p>
+  </footer>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker registrado!'))
+        .catch(err => console.log('Erro ao registrar Service Worker:', err));
+    }
+  </script>
+</body>
+</html>

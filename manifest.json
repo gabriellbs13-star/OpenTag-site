@@ -1,0 +1,22 @@
+{
+  "name": "Open Tag",
+  "short_name": "Open Tag",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#00c4e4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo_opentag.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo_opentag.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
