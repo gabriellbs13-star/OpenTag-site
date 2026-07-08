@@ -1,9 +1,15 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Open Tag - Contato</title>
+  <meta name="description" content="Fale com a Open Tag e receba um orçamento para criar um site profissional. Atendimento direto com o desenvolvedor, resposta rápida via WhatsApp." />
+  <meta property="og:title" content="Open Tag - Contato" />
+  <meta property="og:description" content="Fale com a Open Tag e receba um orçamento para criar um site profissional." />
+  <meta property="og:image" content="assets/img/logo_opentag.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/img/logo_opentag.png" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="manifest" href="manifest.json" />
@@ -11,10 +17,12 @@
 <body>
   <header>
     <nav>
-      <a href="index.html" class="logo">
-        <img src="assets/img/logo_opentag.png" 
-        alt="Logo Open Tag"
-        />
+      <a href="index.html" class="logo" aria-label="Open Tag - Página inicial">
+        <img src="assets/img/logo_opentag.png" alt="Logo da Open Tag" />
+        <span class="brand-copy">
+          <span class="logo-name">Open Tag</span>
+          <span class="logo-slogan">Transformando ideias em código</span>
+        </span>
       </a>
       <div class="menu">
         <a href="index.html">Home</a>
@@ -27,21 +35,40 @@
 
   <main>
     <section class="contato">
-      <h2>Fale com a Open Tag</h2>
-      <p>Entre em contato para solicitar um orçamento ou tirar dúvidas.</p>
-      <div class="contato-info">
-        <p>📧 <strong>Email:</strong> <a href="mailto:opentag08@gmail.com">opentag08@gmail.com</a></p>
-        <p>📱 <strong>WhatsApp:</strong> <a href="https://wa.me/5511991857249" target="_blank">+55 11 99185-7249</a></p>
-        <p>📸 <strong>Instagram:</strong> <a href="https://instagram.com/opentag.br" target="_blank">@opentag.br</a></p>
+      <div class="container">
+        <h2>Fale com a Open Tag</h2>
+        <p style="text-align:center;">Entre em contato para solicitar um orçamento ou tirar dúvidas.</p>
+        <div class="contato-info">
+          <p>📧 <strong>Email:</strong> <a href="mailto:opentag08@gmail.com">opentag08@gmail.com</a></p>
+          <p>📱 <strong>WhatsApp:</strong> <a href="https://wa.me/5511991857249" target="_blank">+55 11 99185-7249</a></p>
+          <p>📸 <strong>Instagram:</strong> <a href="https://instagram.com/opentag.br" target="_blank">@opentag.br</a></p>
+        </div>
+        <div style="text-align:center; margin-top: 30px;">
+          <a href="https://wa.me/5511991857249?text=Olá! Gostaria de solicitar um orçamento com a Open Tag." target="_blank" class="btn-primary">
+            Solicitar orçamento agora
+          </a>
+        </div>
       </div>
     </section>
-
   </main>
 
   <footer>
     <p>Contato: opentag08@gmail.com | WhatsApp: +55 11 99185-7249</p>
     <p>Instagram: <a href="https://instagram.com/opentag.br" target="_blank">@opentag.br</a></p>
   </footer>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker registrado!'))
+        .catch(err => console.log('Erro ao registrar Service Worker:', err));
+    }
+  </script>
+
+  <a class="whatsapp-float"
+   href="https://wa.me/5511991857249?text=Olá! Gostaria de solicitar um orçamento com a Open Tag."
+   target="_blank">
+   💬 Orçamento
+</a>
 </body>
 </html>
-

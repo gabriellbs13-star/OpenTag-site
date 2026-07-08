@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
@@ -12,10 +12,12 @@
 <body>
   <header>
     <nav>
-      <a href="index.html" class="logo">
-        <img src="assets/img/logo_opentag.png" 
-        alt="Logo Open Tag"
-        />
+      <a href="index.html" class="logo" aria-label="Open Tag - Página inicial">
+        <img src="assets/img/logo_opentag.png" alt="Logo da Open Tag" />
+        <span class="brand-copy">
+          <span class="logo-name">Open Tag</span>
+          <span class="logo-slogan">Transformando ideias em código</span>
+        </span>
       </a>
       <div class="menu">
         <a href="index.html">Home</a>
@@ -50,11 +52,18 @@
     botoes.forEach(botao => {
       botao.addEventListener("click", () => {
         const servico = botao.getAttribute("data-servico");
-        const mensagem = `Olá, gostaria de solicitar um orçamento para ${servico}.`;
+        const mensagem = `OlÃ¡, gostaria de solicitar um orÃ§amento para ${servico}.`;
         window.open(`https://wa.me/5511991857249?text=${encodeURIComponent(mensagem)}`, "_blank");
       });
     });
   </script>
+
+  <a class="whatsapp-float"
+   href="https://wa.me/5511991857249?text=Olá! Gostaria de solicitar um orçamento com a Open Tag."
+   target="_blank">
+   💬 Orçamento
+</a>
 </body>
 </html>
+
 

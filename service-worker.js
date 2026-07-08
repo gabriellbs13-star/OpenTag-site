@@ -1,12 +1,13 @@
-const cacheName = "opentag-cache-v1";
+const cacheName = "opentag-cache-v2";
 const assets = [
   "./",
   "./index.html",
   "./servicos.html",
   "./portfolio.html",
   "./contato.html",
-  "./style.css",
-  "./logo_opentag.png"
+  "./assets/css/style.css",
+  "./assets/img/logo_opentag.png",
+  "./manifest.json"
 ];
 
 self.addEventListener("install", e => {
